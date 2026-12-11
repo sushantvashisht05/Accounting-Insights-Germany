@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sushantvashisht05.github.io/Accounting-Insights-Germany/sitemap.xml

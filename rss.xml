@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>Accounting Insights Germany</title>
+    <link>https://sushantvashisht05.github.io/Accounting-Insights-Germany/</link>
+    <description>German accounting, taxation and corporate compliance.</description>
+    <language>en</language>
+    <item>
+      <title>Understanding the German Tax System: A Comprehensive Guide for Corporate Accountants</title>
+      <link>https://sushantvashisht05.github.io/Accounting-Insights-Germany/understanding-german-tax-system.html</link>
+      <guid>https://sushantvashisht05.github.io/Accounting-Insights-Germany/understanding-german-tax-system.html</guid>
+      <description>A practical introduction to German corporate taxation, VAT, tax accounting and statutory compliance.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Accounts Payable Best Practices: Building Efficient and Accurate AP Processes</title>
+      <link>https://sushantvashisht05.github.io/Accounting-Insights-Germany/accounts-payable-best-practices.html</link>
+      <guid>https://sushantvashisht05.github.io/Accounting-Insights-Germany/accounts-payable-best-practices.html</guid>
+      <description>A practical guide to invoice verification, vendor management, payment runs, reconciliations, internal controls and month-end responsibilities.</description>
+    </item>
+    <item>
+      <title>Financial Statement Preparation under HGB: A Practical Overview for Accountants</title>
+      <link>https://sushantvashisht05.github.io/Accounting-Insights-Germany/financial-statement-preparation-under-hgb.html</link>
+      <guid>https://sushantvashisht05.github.io/Accounting-Insights-Germany/financial-statement-preparation-under-hgb.html</guid>
+      <description>A practical overview of financial statement preparation under HGB for accountants in Germany, covering balance sheet preparation, profit and loss statement, reconciliations, accruals, provisions, fixed assets and audit readiness.</description>
+    </item>
+    <item>
+      <title>General Ledger Reconciliation Best Practices: A Practical Guide for Financial Accountants</title>
+      <link>https://sushantvashisht05.github.io/Accounting-Insights-Germany/general-ledger-reconciliation-best-practices.html</link>
+      <guid>https://sushantvashisht05.github.io/Accounting-Insights-Germany/general-ledger-reconciliation-best-practices.html</guid>
+      <description>A practical guide to General Ledger reconciliation best practices for financial accountants, covering bank reconciliations, vendor reconciliations, customer reconciliations, balance sheet reconciliations, documentation and month-end closing controls.</description>
+    </item>
+    <item>
+      <title>HGB vs IFRS: Key Differences Every Accountant Should Know</title>
+      <link>https://sushantvashisht05.github.io/Accounting-Insights-Germany/hgb-vs-ifrs.html</link>
+      <guid>https://sushantvashisht05.github.io/Accounting-Insights-Germany/hgb-vs-ifrs.html</guid>
+      <description>A practical overview of the key differences between HGB and IFRS for accountants working with German and international reporting environments.</description>
+    </item>
+    <item>
+      <title>Month-End Closing Checklist for Financial Accountants</title>
+      <link>https://sushantvashisht05.github.io/Accounting-Insights-Germany/month-end-closing-checklist.html</link>
+      <guid>https://sushantvashisht05.github.io/Accounting-Insights-Germany/month-end-closing-checklist.html</guid>
+      <description>A structured month-end closing checklist covering reconciliations, accruals, prepayments, depreciation, VAT, reporting and review controls.</description>
+    </item>
+    <item>
+      <title>SAP FI for Financial Accountants: The Essential Concepts Every Accountant Should Know</title>
+      <link>https://sushantvashisht05.github.io/Accounting-Insights-Germany/sap-fi-for-financial-accountants.html</link>
+      <guid>https://sushantvashisht05.github.io/Accounting-Insights-Germany/sap-fi-for-financial-accountants.html</guid>
+      <description>A practical guide to SAP FI for financial accountants, covering General Ledger Accounting, Accounts Payable, Accounts Receivable, Asset Accounting, Month-End Closing and key SAP skills for accounting roles in Germany.</description>
+    </item>
+    <item>
+      <title>VAT Accounting in Germany: A Practical Overview</title>
+      <link>https://sushantvashisht05.github.io/Accounting-Insights-Germany/vat-accounting-germany.html</link>
+      <guid>https://sushantvashisht05.github.io/Accounting-Insights-Germany/vat-accounting-germany.html</guid>
+      <description>A practical overview of VAT accounting in Germany, including domestic transactions, EU transactions, imports and documentation discipline.</description>
+    </item>
+  </channel>
+</rss>

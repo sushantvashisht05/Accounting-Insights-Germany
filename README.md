@@ -1,24 +1,11 @@
-# Accounting Insights Germany — Public Ready Flat Version
+# Accounting Insights Germany
 
-No folders. Upload all files directly into the GitHub repository root.
+Static website for GitHub Pages. Upload the contents of this folder (not the enclosing folder) to the existing repository root. Keep the existing deployment branch and URL. Existing eight article filenames are unchanged.
 
-Repository name:
-accounting-insights-germany
+## Publishing
+Copy article-template.html to a new descriptive filename, replace placeholders and add article content. Add an article-card to index.html with data-group (Accounting, Taxation, ERP), data-search (article text or relevant keywords), title, summary and link; update sitemap.xml. The search operates locally, without a backend. The existing articles have full-text search data. Update the featured section when relevant. Do not publish the unfilled template as an article.
 
-Description:
-Professional finance publication covering HGB, IFRS, VAT Accounting, SAP FI, General Ledger Accounting, Month-End Closing and Financial Reporting in Germany.
+## Before commercial launch
+The editorial page is not a complete legally verified Impressum or privacy notice. Confirm required operator/contact information and actual hosting data practices before publishing or monetizing. Newsletter, analytics and payments are not connected. Existing article substance was preserved, not re-audited for current law. CSV resources are basic editable starter files, not automated Excel models.
 
-Future article workflow:
-1. Ask ChatGPT to create the new article HTML file.
-2. Upload the new article file to GitHub.
-3. Upload the updated index.html if you want the article visible on the homepage.
-
-Files:
-- index.html
-- styles.css
-- script.js
-- favicon.svg
-- article-template.html
-- hgb-vs-ifrs.html
-- month-end-closing-checklist.html
-- vat-accounting-germany.html
+Newsletter: the Brevo iframe is stored in an inert HTML template in index.html. Do not activate until valid correspondence address, privacy notice, consent wording and spam protection are resolved. Then replace the template wrapper with its contents, adjust height as needed, and test confirmation emails. RSS/campaign automation is not configured.
