@@ -6,3 +6,5 @@
 
 /* Newsletter sign-up */
 .newsletter-signup{margin-top:1.5rem;padding-top:1.25rem;border-top:1px solid #bca77d}.newsletter-panel a.newsletter-cta{display:inline-block;background:#dcc18a;color:#142238;font-weight:700;text-decoration:none;padding:.85rem 1.3rem;border-radius:5px;margin:.5rem 0}.newsletter-panel a.newsletter-cta:hover{background:#ecd5a4}.newsletter-panel a.newsletter-cta:focus-visible{outline:3px solid currentColor;outline-offset:4px}.newsletter-note{font-size:.875rem;max-width:65ch;margin-top:.8rem}
+
+.legal-links{line-height:1.6}.legal-page address{font-style:normal;line-height:1.7;margin-bottom:1.25rem}.legal-page section[id],.legal-page h3[id]{scroll-margin-top:110px}.legal-page section[lang=en]{border-top:1px solid var(--line);padding-top:2rem;margin-top:3rem}.footer{flex-wrap:wrap}
